@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="学习记录"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:layout_marginStart="16dp"
+            android:layout_marginBottom="12dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <!-- 问题集、收藏、消息、实践的子布局 -->
+            <include layout="@layout/item_me_icon_text" android:id="@+id/layout_my_questions"/>
+            <include layout="@layout/item_me_icon_text" android:id="@+id/layout_my_collections"/>
+            <include layout="@layout/item_me_icon_text" android:id="@+id/layout_my_messages"/>
+            <include layout="@layout/item_me_icon_text" android:id="@+id/layout_my_practice"/>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="8dp">
+
+        <!-- 【核心新增】用户信息区域 -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="24dp"
+            android:background="@android:color/white">
+
+            <ImageView
+                android:id="@+id/iv_user_avatar"
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:src="@drawable/ic_mine"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent" />
+
+            <TextView
+                android:id="@+id/tv_user_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:text="登录用户ID"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                app:layout_constraintStart_toEndOf="@id/iv_user_avatar"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/iv_user_avatar"
+                app:layout_constraintBottom_toBottomOf="@id/iv_user_avatar" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- 分割区域 -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="8dp" />
+
+        <!-- 包含卡片1: 积分记录 -->
+        <include layout="@layout/card_me_points" />
+
+        <!-- 包含卡片2: 学习记录 -->
+        <include layout="@layout/card_me_study_records" />
+
+        <!-- 包含卡片3: 积分工具 -->
+        <include layout="@layout/card_me_points_tools" />
+
+        <!-- 包含卡片4: 更多 -->
+        <include layout="@layout/card_me_more" />
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -25,8 +25,8 @@
 
     <fragment
         android:id="@+id/navigation_profile"
-        android:name="com.example.kanghuandroid.Fragment.FragmentMine"
+        android:name="com.example.kanghuandroid.Fragment.MeFragment"
         android:label="我的"
-        tools:layout="@layout/fragment_mine" />
+        tools:layout="@layout/fragment_me" />
 
 </navigation>

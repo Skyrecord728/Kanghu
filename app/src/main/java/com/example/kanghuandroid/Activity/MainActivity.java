@@ -8,8 +8,8 @@ import androidx.fragment.app.Fragment;
 
 import com.example.kanghuandroid.Fragment.FragmentDiscover;
 import com.example.kanghuandroid.Fragment.FragmentHome;
-import com.example.kanghuandroid.Fragment.FragmentMine;
 import com.example.kanghuandroid.Fragment.FragmentStudy;
+import com.example.kanghuandroid.Fragment.MeFragment;
 import com.example.kanghuandroid.R;
 import com.google.android.material.navigation.NavigationBarView;
 import com.google.android.material.bottomnavigation.BottomNavigationView;
@@ -20,13 +20,11 @@ import com.google.android.material.bottomnavigation.BottomNavigationView;
 public class MainActivity extends AppCompatActivity {
 
     private BottomNavigationView bottomNav;
-    public static String LOGIN_USER = "";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main); // 确保 activity_main.xml 在 res/layout 中存在
-        LOGIN_USER = getIntent().getStringExtra("username");
         bottomNav = findViewById(R.id.bottom_nav); // 确保 BottomNavigationView id 是 bottom_nav
         // 首次启动默认显示首页
         if (savedInstanceState == null) {
@@ -53,8 +51,8 @@ public class MainActivity extends AppCompatActivity {
                     } else if (id == R.id.nav_discover) {
                         replaceFragment(new FragmentDiscover());
                         return true;
-                    } else if (id == R.id.nav_mine) {
-                        replaceFragment(new FragmentMine());
+                    } else if (id == R.id.nav_me) {
+                        replaceFragment(new MeFragment());
                         return true;
                     }
                     return false;

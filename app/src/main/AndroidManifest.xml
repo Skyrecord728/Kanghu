@@ -2,8 +2,13 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.example.kanghuandroid">
 
+    <!-- Permissions should be declared here, directly under the manifest tag -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
     <application
         android:allowBackup="true"
+        android:usesCleartextTraffic="true"
         android:icon="@drawable/logo"
         android:label="@string/app_name"
         android:roundIcon="@drawable/logo"
@@ -18,12 +23,19 @@
             </intent-filter>
         </activity>
         <activity android:name=".Activity.MainActivity"/>
-        <activity android:name=".Activity.AdvertisementDetailActivity"
-            android:label="课程详情"
-            android:theme="@style/Theme.AppCompat.Light.NoActionBar"/>
 
+        <!-- This is the misplaced permission tag that needs to be moved -->
+        <!-- <uses-permission android:name="android.permission.INTERNET" /> -->
 
+        <activity android:name=".Activity.CourseCategoryActivity" />
+        <activity
+            android:name=".Activity.SearchActivity"
+            android:exported="false" />
+        <activity android:name=".Activity.CourseDetailActivity" />
+        <activity android:name=".Activity.VideoPlayerActivity"/>
+        <activity android:name=".Activity.ArticleDetailActivity"/>
+        <activity android:name=".Activity.PostQuestionActivity"/>
+        <activity android:name=".Activity.PointsDetailActivity" />
     </application>
-
 
 </manifest>

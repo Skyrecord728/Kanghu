@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="tv_course_name" type="id" />
+    <item name="tv_teacher_name" type="id" />
+    <item name="iv_article_cover" type="id" />
+    <item name="tv_article_title" type="id" />
+    <item name="tv_article_author_time" type="id" />
+    <item name="tv_question_comment_count" type="id" />
+    <item name="btn_post" type="id" />
+    <item name="et_question_content" type="id" />
+    <item name="recycler_view_images" type="id" />
+    <item name="tv_guideline" type="id" />
+    <item name="divider" type="id" />
+    <item name="search_view" type="id" />
+    <item name="recycler_view_search" type="id" />
+</resources>
